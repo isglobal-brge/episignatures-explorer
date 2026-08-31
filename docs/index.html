@@ -309,9 +309,9 @@ body[data-theme="dark"] .header-logos .logo-dark{display:block}
   margin-bottom:5px;
 }
 .author-list{
-  display:flex;
-  flex-wrap:wrap;
-  gap:4px 15px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px 22px;
   font-size:10.8px;
   line-height:1.5;
 }
@@ -349,7 +349,7 @@ body[data-theme="dark"] .header-logos .logo-tile{
   .header-logos .logo-mark.isglobal img{max-height:39px}
   .authorship{margin-top:11px;padding-top:9px}
   .author-list{display:block}
-  .author{display:block;margin-top:3px}
+  .author{display:block;margin-top:6px}
 }
 </style>
 </head>
@@ -372,7 +372,8 @@ body[data-theme="dark"] .header-logos .logo-tile{
   <div class="authorship-affiliation">Bioinformatics Research Group in Genetic Epidemiology (BRGE), Barcelona Institute for Global Health (ISGlobal)</div>
   <div class="author-list">
     <span class="author"><strong>Albert Alegret-García</strong> · <a href="mailto:albert.alegret@isglobal.org">albert.alegret@isglobal.org</a> · <a href="https://orcid.org/0009-0009-5420-1311" target="_blank" rel="noopener">ORCID 0009-0009-5420-1311 ↗</a></span>
-    <span class="author"><strong>Alejandro Cáceres</strong> · <a href="https://orcid.org/0000-0001-8551-6695" target="_blank" rel="noopener">ORCID 0000-0001-8551-6695 ↗</a></span>
+    <span class="author"><strong>Alejandro Cáceres</strong> · <a href="mailto:alejandro.caceres@isglobal.org">alejandro.caceres@isglobal.org</a> · <a href="https://orcid.org/0000-0001-8551-6695" target="_blank" rel="noopener">ORCID 0000-0001-8551-6695 ↗</a></span>
+    <span class="author"><strong>Luis A. Pérez-Jurado</strong> · <a href="mailto:luis.perez@upf.edu">luis.perez@upf.edu</a> · <a href="https://orcid.org/0000-0002-1988-3005" target="_blank" rel="noopener">ORCID 0000-0002-1988-3005 ↗</a></span>
     <span class="author"><strong>Juan R. González</strong> · <a href="mailto:juanr.gonzalez@isglobal.org">juanr.gonzalez@isglobal.org</a> · <a href="https://orcid.org/0000-0003-3267-2146" target="_blank" rel="noopener">ORCID 0000-0003-3267-2146 ↗</a></span>
   </div>
 </div><div class="summary"><div class="stat"><strong id="statRecords"></strong><span>records</span></div><div class="stat"><strong id="statEpis"></strong><span>episignatures</span></div><div class="stat"><strong id="statDiseases"></strong><span>diseases</span></div><div class="stat"><strong id="statStudies"></strong><span>studies</span></div></div></header>
